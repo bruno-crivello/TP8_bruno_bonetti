@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #a8e063;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== SECCION 1 ===== */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding-top: 80px;
+}
+
+/* TARJETAS */
+.card {
+    background-color: #eee;
+    width: 260px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.card h2 {
+    margin: 15px 0;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #444;
+}
+
+/* IMAGEN */
+.flor {
+    width: 80px;
+}
+
+.arriba {
+    margin-bottom: 10px;
+}
+
+.medio {
+    margin: 10px 0;
+}
+
+.abajo {
+    margin-top: 15px;
+}
+
+/* ===== SECCION 2 ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 260px);
+    gap: 40px;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+/* CAJAS */
+.box {
+    background-color: #eee;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+/* TITULO */
+.titulo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* TEXTO */
+.texto {
+    font-size: 14px;
+    color: #444;
+}
+
+/* IMAGEN GRID */
+.box img {
+    width: 70px;
+}
